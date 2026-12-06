@@ -70,6 +70,7 @@
     "@babel/helpers": "^7.26.10",
     "got": "^11.8.5",
     "word-wrap": "^1.2.4",
-    "@tootallnate/once": "^2.0.1"
+    "@tootallnate/once": "^2.0.1",
+    "glob": "^14.0.6"
   }
 }
