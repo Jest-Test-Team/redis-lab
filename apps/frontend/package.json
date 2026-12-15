@@ -43,6 +43,7 @@
     "@tootallnate/once": "^2.0.1",
     "minimatch": "^11.0.8",
     "cross-spawn": "^7.1.0",
-    "glob": "^14.0.6"
+    "glob": "^14.0.6",
+    "semver": "^7.8.6"
   }
 }
