@@ -38,7 +38,7 @@
     "ws": "^8.23.0",
     "browserslist": "^4.28.7",
     "picomatch": "^2.3.2",
-    "postcss-selector-parser": "^6.1.5",
+    "postcss-selector-parser": "^6.1.6",
     "@babel/core": "^7.29.6",
     "@tootallnate/once": "^2.0.1",
     "minimatch": "^11.0.8",
